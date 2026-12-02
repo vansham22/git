@@ -13,6 +13,7 @@ import sys
 from urllib.parse import quote
 
 DATA, OUT = sys.argv[1], sys.argv[2]
+HIST = sys.argv[3] if len(sys.argv) > 3 else "/home/user/git"
 os.makedirs(OUT, exist_ok=True)
 
 SEARCHES = {
@@ -41,7 +42,22 @@ SEARCHES = {
            "f:gitster s:microproject d:2025-01-01..",
            "Conversations in which the maintainer (Junio C Hamano) wrote about microprojects."),
 }
-REVIEW_SETS = {"s0": "t6407", "s1": "tests", "s2": "all", "s6": "all", "s7": "all"}
+SEARCHES.update({
+    "g1": ("gsoc-1 proposals", "gsoc-1-proposals", 's:proposal (s:GSoC OR s:GSOC) d:2025-01-01..',
+           "Draft GSoC proposals posted to the list in 2025 and 2026, and the mentors' feedback on them."),
+    "g2": ("gsoc-2 introductions", "gsoc-2-introductions", '(s:GSoC OR s:GSOC) s:introduc d:2025-01-01..',
+           "Applicants introducing themselves, and everything in those threads."),
+    "g3": ("gsoc-3 Christian Couder", "gsoc-3-christian-couder", '(s:GSoC OR s:"Summer of Code") f:christian d:2025-01-01..',
+           "GSoC conversations Christian Couder (org admin and mentor) took part in: announcements, AI guidelines, proposals."),
+    "g4": ("gsoc-4 Kaartic Sivaraam", "gsoc-4-kaartic-sivaraam", '(s:GSoC OR s:"Summer of Code") f:kaartic d:2025-01-01..',
+           "GSoC conversations Kaartic Sivaraam (org admin) took part in: launch, results, call for mentors."),
+    "g5": ("gsoc-5 GSoC 2025 and 2026", "gsoc-5-gsoc-2025-2026", '(s:"GSoC 2025" OR s:"GSoC 2026") d:2025-01-01..',
+           "Emails whose subject names GSoC 2025 or 2026."),
+    "g6": ("gsoc-6 weekly blogs and reports", "gsoc-6-weekly-blogs", '(s:GSoC OR s:Outreachy) (s:weekly OR s:week OR s:report OR s:blog) d:2025-01-01..',
+           "Weekly blog posts and reports from selected GSoC contributors and Outreachy interns."),
+})
+REVIEW_SETS = {"s0": "t6407", "s1": "tests", "s2": "all", "s6": "all", "s7": "all",
+               "g1": "all", "g2": "gsoc", "g3": "gsoc", "g4": "gsoc", "g5": "gsoc"}
 
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+(\.[\w-]+)+")
 
@@ -86,8 +102,15 @@ def newtext(b):
 
 
 accepted = set(subprocess.run(
-    ["git", "-C", "/home/user/git", "log", "--format=%s", "upstream/master", "--since=2024-06-01"],
+    ["git", "-C", HIST, "log", "--format=%s", "--since=2024-01-01"],
     capture_output=True, text=True).stdout.splitlines())
+
+
+def norm(t):
+    return re.sub(r"[^a-z0-9]", "", t.lower())
+
+
+accepted = {norm(t) for t in accepted}
 
 
 def clean_subj(s):
@@ -122,7 +145,7 @@ def summarize(v):
     reviewers = sorted({who(x) for x in v if is_reply(x)} - set(authors))
     vers = [int(n) for n in re.findall(r"\b[vV](\d+)\b", " ".join(x["subj"] for x in patches))] or [1]
     tests = sorted(set(re.findall(r"\bt\d{4}\b", " ".join(x["subj"] for x in v))))
-    acc = any(clean_subj(x["subj"]) in accepted for x in patches)
+    acc = any(norm(clean_subj(x["subj"])) in accepted for x in patches)
     return dict(first=v[0]["date"][:10], last=v[-1]["date"][:10], n=len(v), ver=max(vers),
                 acc=acc, tests=tests, subj=clean_subj(v[0]["subj"]), authors=authors,
                 reviewers=reviewers, link=link(v[0]))
@@ -142,6 +165,9 @@ def conv_table(rows):
 def wanted(sum_, key):
     if key == "all":
         return True
+    if key == "gsoc":
+        return bool(re.search(r"proposal|introduc|GSoC 20|guideline|mentor|welcom|editing|inquiry|newcomer|question|Summer of Code",
+                              sum_["subj"], re.I))
     if key == "t6407":
         return "t6407" in ",".join(sum_["tests"]) or "t6407" in sum_["subj"]
     return bool(sum_["tests"]) or re.match(r"^(t\d{4}|t:|tests?:)", sum_["subj"])
@@ -232,7 +258,7 @@ for s, (title, fname, query, purpose) in SEARCHES.items():
              f"| Conversations | {len(ths)} |",
              f"| First email | {dates[0][:10]} |", f"| Last email | {dates[-1][:10]} |", "",
              "\"In Git?\" means a patch with the same title is in Git's `master` history "
-             "(checked on 2 December 2026, history from June 2024). \"no\" can also mean the patch "
+             "(checked on 3 December 2026 against history from January 2024). \"no\" can also mean the patch "
              "was accepted under a different title.", "",
              "If the first email of a conversation is not in this download (only a later reply matched "
              "the search), the Author column shows whoever wrote the earliest email that is in the download.", ""]
@@ -244,6 +270,8 @@ for s, (title, fname, query, purpose) in SEARCHES.items():
         lines += mentions_section(d, ["t6407-merge-binary"])
     lines += ["", "## All conversations", ""]
     big = s in ("s4", "s5", "s0", "s3")
+    if s.startswith("g"):
+        big = False
     shown = [r for r in rows if (not big) or r["tests"] or re.match(r"^(t\d{4}|t:|tests?:)", r["subj"])]
     if big and len(shown) < len(rows):
         lines += [f"Only the {len(shown)} conversations about test scripts are listed "
@@ -253,6 +281,16 @@ for s, (title, fname, query, purpose) in SEARCHES.items():
         lines += reviews_section(ths, REVIEW_SETS[s])
     if s in ("s4", "s5"):
         lines += advice_section(d)
+    if s == "g6":
+        lines += ["", "## The opening of each blog post", "",
+                  "The first lines of every post, to show what a weekly report looks like. Follow the link for the rest.", ""]
+        for x in sorted(d, key=lambda x: x["date"]):
+            if is_reply(x):
+                continue
+            t = newtext(x["body"]).splitlines()
+            lines += [f"### {x['date'][:10]}: {cell(clean_subj(x['subj']), 100)}", "",
+                      f"By {who(x)} ([email]({link(x)}))", "", "```text", *t[:20],
+                      *(["[… cut, see the email for the rest]"] if len(t) > 20 else []), "```", ""]
     with open(os.path.join(OUT, fname + ".md"), "w") as f:
         f.write("\n".join(lines) + "\n")
     index.append((fname, title, query, len(d), len(ths)))

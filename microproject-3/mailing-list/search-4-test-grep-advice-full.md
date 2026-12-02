@@ -13,7 +13,7 @@
 | First email | 2025-01-14 |
 | Last email | 2026-12-02 |
 
-"In Git?" means a patch with the same title is in Git's `master` history (checked on 2 December 2026, history from June 2024). "no" can also mean the patch was accepted under a different title.
+"In Git?" means a patch with the same title is in Git's `master` history (checked on 3 December 2026 against history from January 2024). "no" can also mean the patch was accepted under a different title.
 
 If the first email of a conversation is not in this download (only a later reply matched the search), the Author column shows whoever wrote the earliest email that is in the download.
 
@@ -24,11 +24,11 @@ Only the 32 conversations about test scripts are listed (out of 109).
 
 | # | First | Last | Emails | Versions | In Git? | Tests | Subject | Author | Reviewers |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2025-03-20 | 2025-06-10 | 122 | v4 | no | t0021,t0210,t5316,t5703,t6000 | [t: drop Perl as a mandatory prerequisite](https://lore.kernel.org/git/20250320-b4-pks-t-perlless-v1-0-b1eefe27ac55@pks.im/) | Patrick Steinhardt | Eric Sunshine; Johannes Schindelin; Junio C … |
-| 2 | 2025-04-05 | 2025-04-18 | 30 | v7 | no | t9811 | [t9811: avoid using pipes](https://lore.kernel.org/git/20250405103718.25160-1-anthonywang03@icloud.com/) | Anthony Wang | Eric Sunshine; Junio C Hamano; Karthik Nayak… |
+| 1 | 2025-03-20 | 2025-06-10 | 122 | v4 | **yes** | t0021,t0210,t5316,t5703,t6000 | [t: drop Perl as a mandatory prerequisite](https://lore.kernel.org/git/20250320-b4-pks-t-perlless-v1-0-b1eefe27ac55@pks.im/) | Patrick Steinhardt | Eric Sunshine; Johannes Schindelin; Junio C … |
+| 2 | 2025-04-05 | 2025-04-18 | 30 | v7 | **yes** | t9811 | [t9811: avoid using pipes](https://lore.kernel.org/git/20250405103718.25160-1-anthonywang03@icloud.com/) | Anthony Wang | Eric Sunshine; Junio C Hamano; Karthik Nayak… |
 | 3 | 2025-04-07 | 2025-04-07 | 3 | v2 | no | t9811 | [t9811: avoid using pipes to expose exit codes](https://lore.kernel.org/git/xmqqo6x7nb2a.fsf@gitster.g/) | Junio C Hamano | Anthony Wang |
 | 4 | 2025-04-08 | 2025-04-08 | 2 | v2 | no | t9811 | [t9811: avoid using pipes to expose exit codes](https://lore.kernel.org/git/xmqqtt6zjyma.fsf@gitster.g/) | Junio C Hamano | Anthony Wang |
-| 5 | 2025-06-10 | 2025-07-07 | 3 | v4 | no |  | [t: refactor tests depending on Perl to print data](https://lore.kernel.org/git/xmqq5xh3mgg9.fsf@gitster.g/) | Junio C Hamano | Patrick Steinhardt |
+| 5 | 2025-06-10 | 2025-07-07 | 3 | v4 | **yes** |  | [t: refactor tests depending on Perl to print data](https://lore.kernel.org/git/xmqq5xh3mgg9.fsf@gitster.g/) | Junio C Hamano | Patrick Steinhardt |
 | 6 | 2025-12-06 | 2026-02-24 | 99 | v3 | **yes** | t5319 | [midx: incremental MIDX/bitmap layer compaction](https://lore.kernel.org/git/cover.1765053054.git.me@ttaylorr.com/) | Taylor Blau | (name not given); Jeff King; Junio C Hamano;… |
 | 7 | 2026-01-13 | 2026-01-14 | 2 | v1 | no | t0100 | [t0100: avoid suppressing git exit code](https://lore.kernel.org/git/20260113180409.36683-1-amishhhaaaa@gmail.com/) | amisha | Pushkar Singh |
 | 8 | 2026-01-17 | 2026-01-18 | 4 | v2 | no | t2203 | [t2203: avoid masking exit codes in git status](https://lore.kernel.org/git/xmqqy0lw5cmq.fsf@gitster.g/) | Tian Yuchen | Junio C Hamano; Yushin Tian |
@@ -52,7 +52,7 @@ Only the 32 conversations about test scripts are listed (out of 109).
 | 26 | 2026-10-14 | 2026-11-14 | 10 | v2 | **yes** | t0410 | [t0410: use rev-parse to get the subtree OID](https://lore.kernel.org/git/xmqqcxtcqcfa.fsf@gitster.g/) | Dorine Tipo | Junio C Hamano; Laveesh Bansal |
 | 27 | 2026-10-16 | 2026-10-25 | 13 | v3 | **yes** | t1450 | [What's cooking in git.git (Oct 2026, #06)](https://lore.kernel.org/git/xmqqbj8tckpu.fsf@gitster.g/) | (name not given); Junio C Ham… | Patrick Steinhardt; SZEDER Gábor; Torsten Bö… |
 | 28 | 2026-10-20 | 2026-11-11 | 4 | v2 | no | t1010 | [t1010: add basic tests for mktree --batch](https://lore.kernel.org/git/pull.2270.git.1792497283164.gitgitgadget@gmail.com/) | Roger Koranteng (via GitGitGa… | Junio C Hamano; Laveesh Bansal |
-| 29 | 2026-10-24 | 2026-10-25 | 2 | v1 | no | t1450 | [t1450: use mv -f when overwriting a read only file](https://lore.kernel.org/git/xmqq5wyqz9i4.fsf@gitster.g/) | Junio C Hamano |  |
+| 29 | 2026-10-24 | 2026-10-25 | 2 | v1 | **yes** | t1450 | [t1450: use mv -f when overwriting a read only file](https://lore.kernel.org/git/xmqq5wyqz9i4.fsf@gitster.g/) | Junio C Hamano |  |
 | 30 | 2026-11-07 | 2026-11-11 | 39 | v4 | **yes** |  | [t: add "test-tool genbytes" to avoid slow tr(1) on macOS](https://lore.kernel.org/git/pull.2301.git.1794063565.gitgitgadget@gmail.com/) | Kristofer Karlsson (via GitGi… | Collin Funk; Johannes Sixt; Junio C Hamano; … |
 | 31 | 2026-11-10 | 2026-11-25 | 55 | v2 | no | t9300 | [t9300: group and move tests to other files](https://lore.kernel.org/git/xmqqik24tz2x.fsf@gitster.g/) | Karthik Nayak | Junio C Hamano; Kaartic Sivaraam; Tanga Joris |
 | 32 | 2026-11-12 | 2026-11-12 | 1 | v1 | no | t4150 | [Microproject: t4150 exit-code fix, is this instance still free?](https://lore.kernel.org/git/CAOaM9kds7LPvMgHkQoOwg0r9AmQyn41TptJKZ9ZECOJfc1mWzA@mail.gmail.com/) | GEN-Z |  |

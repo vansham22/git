@@ -13,7 +13,7 @@
 | First email | 2020-06-25 |
 | Last email | 2025-06-10 |
 
-"In Git?" means a patch with the same title is in Git's `master` history (checked on 2 December 2026, history from June 2024). "no" can also mean the patch was accepted under a different title.
+"In Git?" means a patch with the same title is in Git's `master` history (checked on 3 December 2026 against history from January 2024). "no" can also mean the patch was accepted under a different title.
 
 If the first email of a conversation is not in this download (only a later reply matched the search), the Author column shows whoever wrote the earliest email that is in the download.
 
@@ -112,8 +112,8 @@ Only the 10 conversations about test scripts are listed (out of 30).
 | 6 | 2020-11-19 | 2020-11-20 | 4 | v2 | no |  | [tests: run tests omitted by PREPARE_FOR_MAIN_BRANCH](https://lore.kernel.org/git/xmqqo8jtxhyu.fsf@gitster.c.googlers.com/) | Junio C Hamano | Johannes Schindelin |
 | 7 | 2021-12-09 | 2021-12-11 | 47 | v1 | no | t0000,t1010,t1020,t3999,t4000… | [tests: fix broken &&-chains & abort loops on error](https://lore.kernel.org/git/20211209051115.52629-1-sunshine@sunshineco.com/) | Eric Sunshine | Elijah Newren; Fabian Stelzer; Jeff King |
 | 8 | 2022-05-19 | 2022-07-26 | 70 | v5 | no | t6424 | [merge: make restore_state() do as its name says](https://lore.kernel.org/git/xmqq5ym1pgby.fsf@gitster.g/) | Elijah Newren (via GitGitGadg… | Elijah Newren; Eric Sunshine; Junio C Hamano… |
-| 9 | 2024-10-02 | 2025-01-17 | 368 | v11 | no | t1401,t3404,t5500,t5601,t7300 | [Documentation: add comparison of build systems](https://lore.kernel.org/git/xmqqjzeqmkwz.fsf@gitster.g/) | Patrick Steinhardt | (name not given); Christian Couder; David Ag… |
-| 10 | 2024-11-06 | 2024-11-25 | 112 | v3 | no | t5601 | [builtin/blame: fix leaking blame entries with `--incremental`](https://lore.kernel.org/git/732dc6642aa040455f8b5c73fee3417da524e0c8.1730901926.git.ps@pks.im/) | Patrick Steinhardt | Jeff King; Rubén Justo; Toon Claes |
+| 9 | 2024-10-02 | 2025-01-17 | 368 | v11 | **yes** | t1401,t3404,t5500,t5601,t7300 | [Documentation: add comparison of build systems](https://lore.kernel.org/git/xmqqjzeqmkwz.fsf@gitster.g/) | Patrick Steinhardt | (name not given); Christian Couder; David Ag… |
+| 10 | 2024-11-06 | 2024-11-25 | 112 | v3 | **yes** | t5601 | [builtin/blame: fix leaking blame entries with `--incremental`](https://lore.kernel.org/git/732dc6642aa040455f8b5c73fee3417da524e0c8.1730901926.git.ps@pks.im/) | Patrick Steinhardt | Jeff King; Rubén Justo; Toon Claes |
 
 ## Reviewer comments, conversation by conversation
 

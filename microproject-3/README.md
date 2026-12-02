@@ -33,7 +33,8 @@ A plain assignment such as `var=$(git rev-parse HEAD)` is fine.
 | `file-status.txt` | One row per test file with problems: status, number of A/B/C lines, file name |
 | [`FILES.md`](FILES.md) | Every test file that needs a change, grouped by status, with a mailing list search link for each |
 | [`REVIEW-LESSONS.md`](REVIEW-LESSONS.md) | **What reviewers expect**: rules, real review quotes, common mistakes, a model patch and a checklist |
-| [`mailing-list/`](mailing-list/) | One report per mailbox downloaded from lore.kernel.org, with every conversation and reviewer comment |
+| [`GSOC-LESSONS.md`](GSOC-LESSONS.md) | **GSoC with Git**: numbers, who was selected and why, timeline, rules, AI guidelines, proposal structure, mentor feedback, and a month-by-month plan for GSoC 2027 |
+| [`mailing-list/`](mailing-list/) | One report per mailbox downloaded from lore.kernel.org (8 for the microproject, 6 for GSoC), with every conversation and reviewer comment |
 | `make_reports.py`, `mbox_to_json.py` | The tools that turned the downloaded mailboxes into those reports |
 
 ## What the status words mean

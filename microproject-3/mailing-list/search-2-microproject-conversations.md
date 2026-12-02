@@ -13,7 +13,7 @@
 | First email | 2025-10-04 |
 | Last email | 2026-11-28 |
 
-"In Git?" means a patch with the same title is in Git's `master` history (checked on 2 December 2026, history from June 2024). "no" can also mean the patch was accepted under a different title.
+"In Git?" means a patch with the same title is in Git's `master` history (checked on 3 December 2026 against history from January 2024). "no" can also mean the patch was accepted under a different title.
 
 If the first email of a conversation is not in this download (only a later reply matched the search), the Author column shows whoever wrote the earliest email that is in the download.
 

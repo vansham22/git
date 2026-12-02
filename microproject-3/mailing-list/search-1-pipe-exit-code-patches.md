@@ -13,7 +13,7 @@
 | First email | 2021-08-24 |
 | Last email | 2026-11-27 |
 
-"In Git?" means a patch with the same title is in Git's `master` history (checked on 2 December 2026, history from June 2024). "no" can also mean the patch was accepted under a different title.
+"In Git?" means a patch with the same title is in Git's `master` history (checked on 3 December 2026 against history from January 2024). "no" can also mean the patch was accepted under a different title.
 
 If the first email of a conversation is not in this download (only a later reply matched the search), the Author column shows whoever wrote the earliest email that is in the download.
 
@@ -23,31 +23,31 @@ If the first email of a conversation is not in this download (only a later reply
 | # | First | Last | Emails | Versions | In Git? | Tests | Subject | Author | Reviewers |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 2021-08-24 | 2025-03-16 | 6 | v3 | no |  | [gitk: new option to hide prefetch refs](https://lore.kernel.org/git/0004f758-759b-f523-fa3d-dd7759d6eec7@gmail.com/) | Tal Kelrich; Tal Kelrich (via… | Derrick Stolee; Johannes Schindelin; Junio C… |
-| 2 | 2024-08-07 | 2025-01-30 | 195 | v9 | no |  | [Introduce cgit-rs, a Rust wrapper around libgit.a](https://lore.kernel.org/git/cover.1723054623.git.steadmon@google.com/) | Calvin Wan; Josh Steadmon | (name not given); Dragan Simic; Eric Sunshin… |
+| 2 | 2024-08-07 | 2025-01-30 | 195 | v9 | **yes** |  | [Introduce cgit-rs, a Rust wrapper around libgit.a](https://lore.kernel.org/git/cover.1723054623.git.steadmon@google.com/) | Calvin Wan; Josh Steadmon | (name not given); Dragan Simic; Eric Sunshin… |
 | 3 | 2024-09-04 | 2024-09-04 | 4 | v1 | no |  | [contrib/cgit-rs: add a subset of configset wrappers](https://lore.kernel.org/git/xmqq8qw79slu.fsf@gitster.g/) | Junio C Hamano | Josh Steadmon; brian m. carlson |
 | 4 | 2024-09-06 | 2024-10-07 | 18 | v3 | no |  | [libgit-sys: add repo initialization and config access](https://lore.kernel.org/git/xmqq8qw4uz1q.fsf@gitster.g/) | Junio C Hamano | Calvin Wan; Josh Steadmon; Sean Allred; bria… |
-| 5 | 2024-11-13 | 2025-02-03 | 53 | v5 | no | t5504,t5543,t5548 | [transport: don't ignore git-receive-pack(1) exit code on atomic push](https://lore.kernel.org/git/20241113-pks-push-atomic-respect-exit-code-v1-0-7965f01e7f4e@pks.im/) | Jiang Xin; Patrick Steinhardt | Eric Sunshine; Junio C Hamano |
-| 6 | 2025-01-06 | 2025-02-15 | 85 | v6 | no | t5701 | [version: refactor get_uname_info()](https://lore.kernel.org/git/xmqqv7usylll.fsf@gitster.g/) | Usman Akinyemi | (name not given); Christian Couder; Eric Sun… |
-| 7 | 2025-01-24 | 2025-02-01 | 11 | v3 | no | t5701 | [t5701: add setup test to remove side-effect dependency](https://lore.kernel.org/git/xmqq5xm4ytb2.fsf@gitster.g/) | Junio C Hamano | Christian Couder; Usman Akinyemi |
-| 8 | 2025-01-31 | 2025-01-31 | 1 | v4 | no | t5504 | [t5504: modernize test by moving heredocs into test bodies](https://lore.kernel.org/git/xmqqa5b79cgx.fsf@gitster.g/) | Junio C Hamano |  |
-| 9 | 2025-02-02 | 2025-02-04 | 5 | v1 | no | t6423 | [t6423: fix suppression of Git’s exit code in tests](https://lore.kernel.org/git/CAPig+cSBi05Kq1ohxQJ8BwTsis++fAAaVCd8Ep8k=8cLS74jsw@mail.gmail.com/) | ayu-ch | Ayush Chandekar; Eric Sunshine; Junio C Hama… |
+| 5 | 2024-11-13 | 2025-02-03 | 53 | v5 | **yes** | t5504,t5543,t5548 | [transport: don't ignore git-receive-pack(1) exit code on atomic push](https://lore.kernel.org/git/20241113-pks-push-atomic-respect-exit-code-v1-0-7965f01e7f4e@pks.im/) | Jiang Xin; Patrick Steinhardt | Eric Sunshine; Junio C Hamano |
+| 6 | 2025-01-06 | 2025-02-15 | 85 | v6 | **yes** | t5701 | [version: refactor get_uname_info()](https://lore.kernel.org/git/xmqqv7usylll.fsf@gitster.g/) | Usman Akinyemi | (name not given); Christian Couder; Eric Sun… |
+| 7 | 2025-01-24 | 2025-02-01 | 11 | v3 | **yes** | t5701 | [t5701: add setup test to remove side-effect dependency](https://lore.kernel.org/git/xmqq5xm4ytb2.fsf@gitster.g/) | Junio C Hamano | Christian Couder; Usman Akinyemi |
+| 8 | 2025-01-31 | 2025-01-31 | 1 | v4 | **yes** | t5504 | [t5504: modernize test by moving heredocs into test bodies](https://lore.kernel.org/git/xmqqa5b79cgx.fsf@gitster.g/) | Junio C Hamano |  |
+| 9 | 2025-02-02 | 2025-02-04 | 5 | v1 | **yes** | t6423 | [t6423: fix suppression of Git’s exit code in tests](https://lore.kernel.org/git/CAPig+cSBi05Kq1ohxQJ8BwTsis++fAAaVCd8Ep8k=8cLS74jsw@mail.gmail.com/) | ayu-ch | Ayush Chandekar; Eric Sunshine; Junio C Hama… |
 | 10 | 2025-02-04 | 2025-02-05 | 2 | v2 | no | t6422,t6423 | [t6423: fix suppression of Git’s exit code in tests](https://lore.kernel.org/git/xmqqjza5x3go.fsf@gitster.g/) | Ayush Chandekar | Junio C Hamano |
 | 11 | 2025-02-05 | 2025-02-06 | 2 | v2 | no | t6422,t6423 | [t6422: avoid suppressing Git’s exit code in tests](https://lore.kernel.org/git/xmqqh658m840.fsf@gitster.g/) | Junio C Hamano | Ayush Chandekar |
-| 12 | 2025-02-05 | 2025-02-08 | 6 | v4 | no |  | [agent: advertise OS name via agent capability](https://lore.kernel.org/git/xmqqy0ykkqqc.fsf@gitster.g/) | Junio C Hamano | Usman Akinyemi |
-| 13 | 2025-02-14 | 2025-02-15 | 3 | v5 | no | t5701 | [t5701: add setup test to remove side-effect dependency](https://lore.kernel.org/git/xmqqa5aokxhk.fsf@gitster.g/) | Junio C Hamano | Usman Akinyemi |
+| 12 | 2025-02-05 | 2025-02-08 | 6 | v4 | **yes** |  | [agent: advertise OS name via agent capability](https://lore.kernel.org/git/xmqqy0ykkqqc.fsf@gitster.g/) | Junio C Hamano | Usman Akinyemi |
+| 13 | 2025-02-14 | 2025-02-15 | 3 | v5 | **yes** | t5701 | [t5701: add setup test to remove side-effect dependency](https://lore.kernel.org/git/xmqqa5aokxhk.fsf@gitster.g/) | Junio C Hamano | Usman Akinyemi |
 | 14 | 2025-02-18 | 2025-02-18 | 2 | v6 | no |  | [extend agent capability to include OS name](https://lore.kernel.org/git/xmqqa5ajyyby.fsf@gitster.g/) | Junio C Hamano |  |
-| 15 | 2025-03-10 | 2025-03-13 | 20 | v2 | no | t6120 | [drop "name-rev --stdin" support](https://lore.kernel.org/git/20250310231652.3742490-1-gitster@pobox.com/) | Junio C Hamano | Eric Sunshine; Patrick Steinhardt |
-| 16 | 2025-03-19 | 2025-03-25 | 30 | v3 | no |  | [bug: git shows hints that should be suppressed](https://lore.kernel.org/git/7EC98E2F-144D-4974-94F6-FC24B443651D@norbauer.com/) | (name not given); Justin Tobl… | Elijah Newren; Patrick Steinhardt; Phillip W… |
-| 17 | 2025-03-21 | 2025-03-21 | 1 | v1 | no |  | [remote: allow `guess_remote_head()` to suppress advice](https://lore.kernel.org/git/xmqqjz8ivk7t.fsf@gitster.g/) | Junio C Hamano |  |
+| 15 | 2025-03-10 | 2025-03-13 | 20 | v2 | **yes** | t6120 | [drop "name-rev --stdin" support](https://lore.kernel.org/git/20250310231652.3742490-1-gitster@pobox.com/) | Junio C Hamano | Eric Sunshine; Patrick Steinhardt |
+| 16 | 2025-03-19 | 2025-03-25 | 30 | v3 | **yes** |  | [bug: git shows hints that should be suppressed](https://lore.kernel.org/git/7EC98E2F-144D-4974-94F6-FC24B443651D@norbauer.com/) | (name not given); Justin Tobl… | Elijah Newren; Patrick Steinhardt; Phillip W… |
+| 17 | 2025-03-21 | 2025-03-21 | 1 | v1 | **yes** |  | [remote: allow `guess_remote_head()` to suppress advice](https://lore.kernel.org/git/xmqqjz8ivk7t.fsf@gitster.g/) | Junio C Hamano |  |
 | 18 | 2025-03-22 | 2025-03-22 | 1 | v1 | no |  | [-w flag of git diff command hide lines which should not be hidden](https://lore.kernel.org/git/1582116710.20250322182756@yandex.ru/) | Eugen Konkov |  |
 | 19 | 2025-03-23 | 2025-03-23 | 1 | v2 | no |  | [clone: suppress unexpected advice message during clone](https://lore.kernel.org/git/xmqqtt7jr10k.fsf@gitster.g/) | Junio C Hamano |  |
 | 20 | 2025-04-02 | 2025-04-02 | 1 | v1 | no | t9811 | [t9811: avoid using pipes](https://lore.kernel.org/git/20250402081545.94784-1-anthonywang03@icloud.com/) | wang-anthony03 |  |
-| 21 | 2025-04-05 | 2025-04-18 | 30 | v7 | no | t9811 | [t9811: avoid using pipes](https://lore.kernel.org/git/20250405103718.25160-1-anthonywang03@icloud.com/) | Anthony Wang | Eric Sunshine; Junio C Hamano; Karthik Nayak… |
+| 21 | 2025-04-05 | 2025-04-18 | 30 | v7 | **yes** | t9811 | [t9811: avoid using pipes](https://lore.kernel.org/git/20250405103718.25160-1-anthonywang03@icloud.com/) | Anthony Wang | Eric Sunshine; Junio C Hamano; Karthik Nayak… |
 | 22 | 2025-04-07 | 2025-04-07 | 3 | v2 | no | t9811 | [t9811: avoid using pipes to expose exit codes](https://lore.kernel.org/git/xmqqo6x7nb2a.fsf@gitster.g/) | Junio C Hamano | Anthony Wang |
 | 23 | 2025-04-08 | 2025-04-08 | 2 | v2 | no | t9811 | [t9811: avoid using pipes to expose exit codes](https://lore.kernel.org/git/xmqqtt6zjyma.fsf@gitster.g/) | Junio C Hamano | Anthony Wang |
 | 24 | 2025-04-10 | 2025-04-10 | 3 | v1 | no |  | [Command whose exit code indicates clean or dirty working directory](https://lore.kernel.org/git/xmqqlds7om51.fsf@gitster.g/) | Ross Goldberg | Junio C Hamano; brian m. carlson |
-| 25 | 2025-06-24 | 2025-07-10 | 59 | v4 | no |  | [daemon: explicitly allow EINTR during poll()](https://lore.kernel.org/git/ixvokc6osmpxbhsla2s22yldtf6kuyxptnx2f6jh3cchteett4@ubvbyxpb527c/) | Carlo Marcelo Arenas Belón; C… | (name not given); Chris Torek; Eric Sunshine… |
-| 26 | 2025-06-26 | 2025-07-07 | 5 | v3 | no |  | [daemon: use sigaction() to install child_handler()](https://lore.kernel.org/git/xmqqy0teplfa.fsf@gitster.g/) | Junio C Hamano | Carlo Marcelo Arenas Belón; Phillip Wood |
+| 25 | 2025-06-24 | 2025-07-10 | 59 | v4 | **yes** |  | [daemon: explicitly allow EINTR during poll()](https://lore.kernel.org/git/ixvokc6osmpxbhsla2s22yldtf6kuyxptnx2f6jh3cchteett4@ubvbyxpb527c/) | Carlo Marcelo Arenas Belón; C… | (name not given); Chris Torek; Eric Sunshine… |
+| 26 | 2025-06-26 | 2025-07-07 | 5 | v3 | **yes** |  | [daemon: use sigaction() to install child_handler()](https://lore.kernel.org/git/xmqqy0teplfa.fsf@gitster.g/) | Junio C Hamano | Carlo Marcelo Arenas Belón; Phillip Wood |
 | 27 | 2025-06-30 | 2025-06-30 | 1 | v1 | no |  | [daemon: add a self pipe to trigger reaping of children](https://lore.kernel.org/git/xmqqbjq55kf0.fsf@gitster.g/) | Junio C Hamano |  |
 | 28 | 2025-07-10 | 2025-07-15 | 5 | v4 | no |  | [daemon: explicitly allow EINTR during poll()](https://lore.kernel.org/git/xmqqfrf368lz.fsf@gitster.g/) | Junio C Hamano | Carlo Arenas; Phillip Wood |
 | 29 | 2025-08-04 | 2025-08-04 | 1 | v1 | no |  | [gitk: Tcl-9, hide refs by glob, colors in Prefs dialog](https://lore.kernel.org/git/7ee0ae6e-c28d-4681-8020-c7b8cf072c8e@kdbg.org/) | Johannes Sixt |  |
@@ -112,7 +112,7 @@ Patches show only their commit message. Follow the link to read the full email.
 ### 2024-11-13: transport: don't ignore git-receive-pack(1) exit code on atomic push
 
 - **Author:** Jiang Xin; Patrick Steinhardt
-- **Emails:** 53 | **Versions:** up to v5 | **In Git's history:** not found
+- **Emails:** 53 | **Versions:** up to v5 | **In Git's history:** yes
 - **Thread:** https://lore.kernel.org/git/20241113-pks-push-atomic-respect-exit-code-v1-0-7965f01e7f4e@pks.im/
 
 **Commit message of the first version:**
@@ -368,7 +368,7 @@ Will replace.
 ### 2025-01-06: version: refactor get_uname_info()
 
 - **Author:** Usman Akinyemi
-- **Emails:** 85 | **Versions:** up to v6 | **In Git's history:** not found
+- **Emails:** 85 | **Versions:** up to v6 | **In Git's history:** yes
 - **Thread:** https://lore.kernel.org/git/xmqqv7usylll.fsf@gitster.g/
 
 **Commit message of the first version:**
@@ -1161,7 +1161,7 @@ Thanks.
 ### 2025-01-24: t5701: add setup test to remove side-effect dependency
 
 - **Author:** Junio C Hamano
-- **Emails:** 11 | **Versions:** up to v3 | **In Git's history:** not found
+- **Emails:** 11 | **Versions:** up to v3 | **In Git's history:** yes
 - **Thread:** https://lore.kernel.org/git/xmqq5xm4ytb2.fsf@gitster.g/
 
 **Junio C Hamano**, 2025-01-24 ([email](https://lore.kernel.org/git/xmqq5xm4ytb2.fsf@gitster.g/)):
@@ -1365,7 +1365,7 @@ I will add in the next iteration.
 ### 2025-01-31: t5504: modernize test by moving heredocs into test bodies
 
 - **Author:** Junio C Hamano
-- **Emails:** 1 | **Versions:** up to v4 | **In Git's history:** not found
+- **Emails:** 1 | **Versions:** up to v4 | **In Git's history:** yes
 - **Thread:** https://lore.kernel.org/git/xmqqa5b79cgx.fsf@gitster.g/
 
 **Junio C Hamano**, 2025-01-31 ([email](https://lore.kernel.org/git/xmqqa5b79cgx.fsf@gitster.g/)):
@@ -1379,7 +1379,7 @@ the readers that the here-doc is a literal text.
 ### 2025-02-02: t6423: fix suppression of Git’s exit code in tests
 
 - **Author:** ayu-ch
-- **Emails:** 5 | **Versions:** up to v1 | **In Git's history:** not found
+- **Emails:** 5 | **Versions:** up to v1 | **In Git's history:** yes
 - **Thread:** https://lore.kernel.org/git/CAPig+cSBi05Kq1ohxQJ8BwTsis++fAAaVCd8Ep8k=8cLS74jsw@mail.gmail.com/
 
 **Commit message of the first version:**
@@ -1574,7 +1574,7 @@ Ayush
 ### 2025-02-14: t5701: add setup test to remove side-effect dependency
 
 - **Author:** Junio C Hamano
-- **Emails:** 3 | **Versions:** up to v5 | **In Git's history:** not found
+- **Emails:** 3 | **Versions:** up to v5 | **In Git's history:** yes
 - **Thread:** https://lore.kernel.org/git/xmqqa5aokxhk.fsf@gitster.g/
 
 **Junio C Hamano**, 2025-02-14 ([email](https://lore.kernel.org/git/xmqqa5aokxhk.fsf@gitster.g/)):
@@ -1627,7 +1627,7 @@ Thank you.
 ### 2025-03-10: drop "name-rev --stdin" support
 
 - **Author:** Junio C Hamano
-- **Emails:** 20 | **Versions:** up to v2 | **In Git's history:** not found
+- **Emails:** 20 | **Versions:** up to v2 | **In Git's history:** yes
 - **Thread:** https://lore.kernel.org/git/20250310231652.3742490-1-gitster@pobox.com/
 
 **Commit message of the first version:**
@@ -1771,7 +1771,7 @@ Signed-off-by: Anthony Wang <[email hidden]>
 ### 2025-04-05: t9811: avoid using pipes
 
 - **Author:** Anthony Wang
-- **Emails:** 30 | **Versions:** up to v7 | **In Git's history:** not found
+- **Emails:** 30 | **Versions:** up to v7 | **In Git's history:** yes
 - **Thread:** https://lore.kernel.org/git/20250405103718.25160-1-anthonywang03@icloud.com/
 
 **Commit message of the first version:**

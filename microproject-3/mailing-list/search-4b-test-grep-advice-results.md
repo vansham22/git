@@ -13,7 +13,7 @@
 | First email | 2025-03-20 |
 | Last email | 2026-11-30 |
 
-"In Git?" means a patch with the same title is in Git's `master` history (checked on 2 December 2026, history from June 2024). "no" can also mean the patch was accepted under a different title.
+"In Git?" means a patch with the same title is in Git's `master` history (checked on 3 December 2026 against history from January 2024). "no" can also mean the patch was accepted under a different title.
 
 If the first email of a conversation is not in this download (only a later reply matched the search), the Author column shows whoever wrote the earliest email that is in the download.
 
@@ -24,10 +24,10 @@ Only the 31 conversations about test scripts are listed (out of 113).
 
 | # | First | Last | Emails | Versions | In Git? | Tests | Subject | Author | Reviewers |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2025-03-20 | 2025-03-20 | 1 | v1 | no |  | [t: introduce PERL_TEST_HELPERS prerequisite](https://lore.kernel.org/git/20250320-b4-pks-t-perlless-v1-6-b1eefe27ac55@pks.im/) | Patrick Steinhardt |  |
-| 2 | 2025-03-25 | 2025-03-25 | 1 | v2 | no |  | [t: introduce PERL_TEST_HELPERS prerequisite](https://lore.kernel.org/git/20250325-b4-pks-t-perlless-v2-6-4b87b8072670@pks.im/) | Patrick Steinhardt |  |
-| 3 | 2025-03-27 | 2025-03-27 | 1 | v3 | no |  | [t: introduce PERL_TEST_HELPERS prerequisite](https://lore.kernel.org/git/20250327-b4-pks-t-perlless-v3-6-b436de9da1b8@pks.im/) | Patrick Steinhardt |  |
-| 4 | 2025-04-03 | 2025-04-03 | 1 | v4 | no |  | [t: introduce PERL_TEST_HELPERS prerequisite](https://lore.kernel.org/git/20250403-b4-pks-t-perlless-v4-6-be20ac3db39a@pks.im/) | Patrick Steinhardt |  |
+| 1 | 2025-03-20 | 2025-03-20 | 1 | v1 | **yes** |  | [t: introduce PERL_TEST_HELPERS prerequisite](https://lore.kernel.org/git/20250320-b4-pks-t-perlless-v1-6-b1eefe27ac55@pks.im/) | Patrick Steinhardt |  |
+| 2 | 2025-03-25 | 2025-03-25 | 1 | v2 | **yes** |  | [t: introduce PERL_TEST_HELPERS prerequisite](https://lore.kernel.org/git/20250325-b4-pks-t-perlless-v2-6-4b87b8072670@pks.im/) | Patrick Steinhardt |  |
+| 3 | 2025-03-27 | 2025-03-27 | 1 | v3 | **yes** |  | [t: introduce PERL_TEST_HELPERS prerequisite](https://lore.kernel.org/git/20250327-b4-pks-t-perlless-v3-6-b436de9da1b8@pks.im/) | Patrick Steinhardt |  |
+| 4 | 2025-04-03 | 2025-04-03 | 1 | v4 | **yes** |  | [t: introduce PERL_TEST_HELPERS prerequisite](https://lore.kernel.org/git/20250403-b4-pks-t-perlless-v4-6-be20ac3db39a@pks.im/) | Patrick Steinhardt |  |
 | 5 | 2025-04-07 | 2025-04-07 | 2 | v2 | no | t9811 | [t9811: Improve test coverage and clarity](https://lore.kernel.org/git/20250407111824.46518-1-anthonywang03@icloud.com/) | Anthony Wang | Junio C Hamano |
 | 6 | 2025-04-07 | 2025-04-07 | 1 | v3 | no | t9811 | [t9811: Improve test coverage and clarity](https://lore.kernel.org/git/20250407172504.50849-1-anthonywang03@icloud.com/) | Anthony Wang |  |
 | 7 | 2026-01-14 | 2026-01-14 | 1 | v1 | no | t0100 | [t0100: avoid suppressing git exit code](https://lore.kernel.org/git/CALE2CrQFZngj6_NDuf0S=_-nDrrf6b6r=C9jMyEVjwMqvh6J2w@mail.gmail.com/) | Pushkar Singh |  |

@@ -13,7 +13,7 @@
 | First email | 2024-08-04 |
 | Last email | 2026-10-30 |
 
-"In Git?" means a patch with the same title is in Git's `master` history (checked on 2 December 2026, history from June 2024). "no" can also mean the patch was accepted under a different title.
+"In Git?" means a patch with the same title is in Git's `master` history (checked on 3 December 2026 against history from January 2024). "no" can also mean the patch was accepted under a different title.
 
 If the first email of a conversation is not in this download (only a later reply matched the search), the Author column shows whoever wrote the earliest email that is in the download.
 
@@ -23,10 +23,10 @@ If the first email of a conversation is not in this download (only a later reply
 | # | First | Last | Emails | Versions | In Git? | Tests | Subject | Author | Reviewers |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 2024-08-04 | 2024-08-05 | 15 | v3 | no | t7004 | [t7004-tag: do not prepare except outside test_expect_success](https://lore.kernel.org/git/CAPig+cSAG4hcLRg9nAg7JGssm5Eh87-z4kWSu_RLgJZuzhyX8w@mail.gmail.com/) | AbdAlRahman Gad | Eric Sunshine; Junio C Hamano; Patrick Stein… |
-| 2 | 2024-08-05 | 2024-08-06 | 21 | v4 | no | t7004 | [t7004: Modernize the style](https://lore.kernel.org/git/xmqqzfpqzdgk.fsf@gitster.g/) | AbdAlRahman Gad | Eric Sunshine; Junio C Hamano |
-| 3 | 2024-10-06 | 2024-10-07 | 63 | v7 | no | t3404 | [t3404: avoid losing exit status to pipes](https://lore.kernel.org/git/CAPig+cTb4mgpXnN79UrXvjvCnqGZhaR51oZX_Ds=HwdqQYFN9w@mail.gmail.com/) | Usman Akinyemi (via GitGitGad… | (name not given); Eric Sunshine; Kristoffer … |
+| 2 | 2024-08-05 | 2024-08-06 | 21 | v4 | **yes** | t7004 | [t7004: Modernize the style](https://lore.kernel.org/git/xmqqzfpqzdgk.fsf@gitster.g/) | AbdAlRahman Gad | Eric Sunshine; Junio C Hamano |
+| 3 | 2024-10-06 | 2024-10-07 | 63 | v7 | **yes** | t3404 | [t3404: avoid losing exit status to pipes](https://lore.kernel.org/git/CAPig+cTb4mgpXnN79UrXvjvCnqGZhaR51oZX_Ds=HwdqQYFN9w@mail.gmail.com/) | Usman Akinyemi (via GitGitGad… | (name not given); Eric Sunshine; Kristoffer … |
 | 4 | 2024-10-08 | 2024-10-11 | 9 | v3 | no | t6050 | [t6050: avoid pipes in git related commands](https://lore.kernel.org/git/20241008162117.6452-1-chizobajames21@gmail.com/) | (name not given) | Chizoba ODINAKA; Eric Sunshine; Patrick Stei… |
-| 5 | 2024-10-11 | 2024-10-22 | 16 | v7 | no | t6050 | [t6050: avoid pipes with downstream Git commands](https://lore.kernel.org/git/xmqq8quuiq4x.fsf@gitster.g/) | (name not given) | Chizoba ODINAKA; Eric Sunshine; Junio C Hama… |
+| 5 | 2024-10-11 | 2024-10-22 | 16 | v7 | **yes** | t6050 | [t6050: avoid pipes with downstream Git commands](https://lore.kernel.org/git/xmqq8quuiq4x.fsf@gitster.g/) | (name not given) | Chizoba ODINAKA; Eric Sunshine; Junio C Hama… |
 | 6 | 2026-03-26 | 2026-03-26 | 2 | v1 | **yes** | t8003 | [t8003: avoid suppressing git's exit code](https://lore.kernel.org/git/xmqq4im2sjnu.fsf@gitster.g/) | Trieu Huynh | Junio C Hamano |
 | 7 | 2026-03-28 | 2026-03-28 | 2 | v1 | **yes** | t8003 | [t8003: avoid suppressing git's exit code](https://lore.kernel.org/git/20260328132955.172262-1-vikingtc4@gmail.com/) | Trieu Huynh |  |
 | 8 | 2026-07-15 | 2026-07-16 | 3 | v1 | **yes** | t7614 | [t7614: avoid hiding git's exit code in a pipe](https://lore.kernel.org/git/xmqq1pd4m4ea.fsf@gitster.g/) | Shlok Kulshreshtha | Junio C Hamano |
@@ -191,7 +191,7 @@ Patrick
 ### 2024-08-05: t7004: Modernize the style
 
 - **Author:** AbdAlRahman Gad
-- **Emails:** 21 | **Versions:** up to v4 | **In Git's history:** not found
+- **Emails:** 21 | **Versions:** up to v4 | **In Git's history:** yes
 - **Thread:** https://lore.kernel.org/git/xmqqzfpqzdgk.fsf@gitster.g/
 
 **Commit message of the first version:**
@@ -434,7 +434,7 @@ would cause only a tiny ripple since it touches only two small chunks
 ### 2024-10-06: t3404: avoid losing exit status to pipes
 
 - **Author:** Usman Akinyemi (via GitGitGadget)
-- **Emails:** 63 | **Versions:** up to v7 | **In Git's history:** not found
+- **Emails:** 63 | **Versions:** up to v7 | **In Git's history:** yes
 - **Thread:** https://lore.kernel.org/git/CAPig+cTb4mgpXnN79UrXvjvCnqGZhaR51oZX_Ds=HwdqQYFN9w@mail.gmail.com/
 
 **Commit message of the first version:**
@@ -1258,7 +1258,7 @@ away, not capturing it to a file for comparison via `test_cmp`.
 ### 2024-10-11: t6050: avoid pipes with downstream Git commands
 
 - **Author:** (name not given)
-- **Emails:** 16 | **Versions:** up to v7 | **In Git's history:** not found
+- **Emails:** 16 | **Versions:** up to v7 | **In Git's history:** yes
 - **Thread:** https://lore.kernel.org/git/xmqq8quuiq4x.fsf@gitster.g/
 
 **Commit message of the first version:**

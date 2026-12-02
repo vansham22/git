@@ -107,8 +107,8 @@ Every 2025–2026 patch for this microproject that I found:
 
 | When | File | Result | Versions | What we learn |
 |---|---|---|---|---|
-| Feb 2025 | t6423 / t6422 | Approved in review; not found in Git's history | v2 | Use imperative mood; fix spelling; mark rerolls as v2 |
-| Apr 2025 | t9811 | **Not accepted** | **v7** | The improved check **broke Git's CI on macOS**. It's a Perforce test nobody could run locally |
+| Feb 2025 | t6423 | ✅ Accepted (2 Feb 2025). The author, Ayush Chandekar, was **selected for GSoC 2025** | v2 | Use imperative mood; fix spelling; mark rerolls as v2 |
+| Apr 2025 | t9811 | ✅ Accepted at **v7** (16 Apr 2025), but it **broke Git's CI on macOS**; Junio had to fix it 2 days later | **v7** | It's a Perforce test nobody could run locally. Choose a test you can run |
 | Jan 2026 | t5500 | ✅ Accepted | v2 | Present tense; shorter lines; use the right helper |
 | Jan 2026 | t0100 | ❌ No v2 sent after the review | v1 | **Always answer the review** |
 | Feb–Mar 2026 | t3700 | ✅ Accepted | v3 | Too many "while at it" changes → split into 2 patches; base v2 on master |
