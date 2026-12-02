@@ -31,6 +31,10 @@ A plain assignment such as `var=$(git rev-parse HEAD)` is fine.
 | `scan_mp3.py` | The scanner that finds the three forms in test scripts |
 | `problem-lines.tsv` | Every problem line found. Columns: file, form (A/B/C), line number, the line |
 | `file-status.txt` | One row per test file with problems: status, number of A/B/C lines, file name |
+| [`FILES.md`](FILES.md) | Every test file that needs a change, grouped by status, with a mailing list search link for each |
+| [`REVIEW-LESSONS.md`](REVIEW-LESSONS.md) | **What reviewers expect**: rules, real review quotes, common mistakes, a model patch and a checklist |
+| [`mailing-list/`](mailing-list/) | One report per mailbox downloaded from lore.kernel.org, with every conversation and reviewer comment |
+| `make_reports.py`, `mbox_to_json.py` | The tools that turned the downloaded mailboxes into those reports |
 
 ## What the status words mean
 
@@ -53,7 +57,9 @@ A plain assignment such as `var=$(git rev-parse HEAD)` is fine.
 | Free, with only form A, 2 to 5 lines | 22 (18 without the git-svn / git-p4 tests) |
 
 My chosen file: **`t/t6407-merge-binary.sh`** (lines 14, 24, 31, form A only).
-Backups: `t6013`, `t1415`, `t3501`.
+Backups: `t6013`, `t1415`.
+(Update 3 December 2026: `t3501` is no longer a backup, because a patch
+from October–November 2026 is changing it. See `REVIEW-LESSONS.md`.)
 
 ## Rejected March 2026 series (do not pick these)
 
